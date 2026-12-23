@@ -19,9 +19,13 @@ A translucent, borderless **Liquid Glass Android Launcher** featuring zero-backg
 - **Water-Drop Scroll & Transitions:** 4 scroll effects (`Water Drop`, `Bubble`, `Hydro Wave`, `Lens`), expanding touch ripple rings + droplets, and **Android 13+ GPU AGSL refraction shaders** (with smooth Canvas fallback on older Android).
 - **Liquid Glass Customization Studio:** Full settings panel for grid size, icon size, glass opacity/vibrancy/rim, animation speed, clock style/size/offset/24h, dock density, sort order, hidden apps, and one-tap default launcher setup.
 
-## Download
+## Download APK
 
-Grab the latest signed APK from the **Releases** page (`LiquidGlassLauncher.apk`, ~4.7 MB).
+**[⬇️ Download LiquidGlassLauncher.apk (v1.0.0 • 4.7 MB)](https://github.com/nischaymagre28-commits/LiquidGlassLauncher-Depth/raw/main/dist/LiquidGlassLauncher.apk)**
+
+- Signed release APK (APK Signature Scheme v2 verified)
+- Compatible with **Android 7.0 – 16** (`minSdk 24`, `targetSdk 35`) — **Google Pixel 10a**, **Realme C83**, and all Android mobiles
+- Install → Open **Liquid Glass** → Tap **Settings** droplet (top-right) → **Set as Default Home Launcher**
 
 ## Building from Source
 
