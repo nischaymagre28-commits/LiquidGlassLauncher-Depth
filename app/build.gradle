@@ -1,0 +1,67 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.liquidglass.launcher'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.liquidglass.launcher"
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        versionName "1.0.0"
+        vectorDrawables {
+            useSupportLibrary true
+        }
+    }
+
+    signingConfigs {
+        release {
+            def ksPath = System.getenv("LG_KEYSTORE_PATH") ?: "${rootDir}/keystore/liquidglass-release.jks"
+            def ksFile = file(ksPath)
+            if (ksFile.exists() && System.getenv("LG_STORE_PASSWORD")) {
+                storeFile ksFile
+                storePassword System.getenv("LG_STORE_PASSWORD")
+                keyAlias System.getenv("LG_KEY_ALIAS") ?: "liquidglass"
+                keyPassword System.getenv("LG_KEY_PASSWORD") ?: System.getenv("LG_STORE_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            if (signingConfigs.release.storeFile != null) {
+                signingConfig signingConfigs.release
+            } else {
+                signingConfig signingConfigs.debug
+            }
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+    packaging {
+        resources {
+            excludes += ['/META-INF/{AL2.0,LGPL2.1}']
+        }
+    }
+}
+
+dependencies {
+    // Lean pure-framework architecture for maximum speed & universal Android compatibility
+    implementation 'androidx.annotation:annotation:1.8.2'
+}

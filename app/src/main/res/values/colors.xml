@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="transparent">#00000000</color>
+    <color name="deep_ocean">#070D1D</color>
+    <color name="glass_tint_light">#28FFFFFF</color>
+    <color name="glass_border_light">#55FFFFFF</color>
+    <color name="text_primary">#F5F9FF</color>
+    <color name="text_secondary">#B8CCE6</color>
+    <color name="accent_aqua">#5CE7FF</color>
+    <color name="accent_violet">#9B7BFF</color>
+    <color name="accent_emerald">#3FF0A8</color>
+</resources>

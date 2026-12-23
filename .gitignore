@@ -1,0 +1,15 @@
+# Android / Gradle build outputs
+*.iml
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing keystore — keep private, never commit to a public repo!
+keystore/
+*.jks
+*.keystore
